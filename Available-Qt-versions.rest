@@ -1,0 +1,35 @@
+
+Here is an available combinations of Qt versions and platforms.
+It is based on contents at https://download.qt.io/ as in January, 2021.
+
+WARNING: Older versions may be removed and new version will be added,
+because The Qt Foundation maintains the site and aqtinstall just see there.
+So there is no guarantee for you to be able to install versions listed here.
+
+
+Desktop
+=======
+
+Qt SDK for Desktop applications are provided for linux, mac and windows.
+
+Linux
+-----
+
++-----------+---------------------------------------------+
+| Variant   | Qt Versions                                 |
++===========+=============================================+
+| gcc_64    | - 6.0.1, 6.0.0, 5.13.0                      |
+|           | - 5.15.2, 5.15.1, 5.15.0                    |
+|           | - 5.14.2, 5.14.1, 5.14.0                    |
+|           | - 5.13.2, 5.13.1                            |
+|           | - 5.12.9, 5.12.8, 5.12.7, 5.12.6, 5.12.5,   |
+|           |   5.12.4, 5.12.3, 5.12.2, 5.12.1, 5.12.0    |
+|           | - 5.11.3, 5.11.2, 5.11.1, 5.11.0            |
+|           | - 5.10.1, 5.10.0                            |
+|           | - 5.9.9, 5.9.8, 5.9.7, 5.9.6, 5.9.5         |
++-----------+---------------------------------------------+
+|   wasm_32 | - 5.15.2, 5.15.1, 5.15.0                    |
+|           | - 5.14.2, 5.14.1, 5.14.0                    |
+|           | - 5.13.2, 5.13.1                            |
++-----------+---------------------------------------------+
+
